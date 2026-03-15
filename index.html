@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Yordanos ✨</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Raleway:wght@300;400;600;700;900&family=Great+Vibes&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ══════════════ CINEMATIC INTRO ══════════════ -->
+  <div id="intro">
+    <canvas id="intro-canvas"></canvas>
+    <div class="intro-content" id="introContent">
+      <div class="intro-pre" id="introPre">The Universe Presents</div>
+      <div class="intro-name" id="introName">
+        <span class="inl" style="--i:0">Y</span><span class="inl" style="--i:1">O</span><span class="inl" style="--i:2">R</span><span class="inl" style="--i:3">D</span><span class="inl" style="--i:4">A</span><span class="inl" style="--i:5">N</span><span class="inl" style="--i:6">O</span><span class="inl" style="--i:7">S</span>
+      </div>
+      <div class="intro-tagline" id="introTag">A Celebration of Something Rare</div>
+      <div class="intro-loader-wrap"><div class="intro-loader-fill" id="introFill"></div></div>
+    </div>
+  </div>
+
+  <!-- ══════════════ FIXED CANVASES ══════════════ -->
+  <canvas id="aurora-canvas"></canvas>
+  <canvas id="fx-canvas"></canvas>
+
+  <!-- ══════════════ UI CHROME ══════════════ -->
+  <button id="music-btn" title="Toggle Birthday Music">🎵</button>
+  <div id="scroll-bar"></div>
+
+  <!-- ══════════════════════════════════════════
+       §1  HERO
+  ══════════════════════════════════════════ -->
+  <section id="hero" class="site-section">
+    <div class="hero-glow-bg"></div>
+    <div class="hero-inner">
+      <div class="hero-badge">✦ A Cosmic Birthday ✦</div>
+
+      <h1 class="hero-h1">
+        <span class="h1-top">HAPPY BIRTHDAY</span>
+        <span class="h1-cutie">CUTIE</span>
+        <span class="h1-emojis">🎉✨🎊</span>
+      </h1>
+
+      <p class="hero-sub">
+        To the most adorable human, also known as
+        <span class="buch-inline">Buchuchu</span> 😌✨
+      </p>
+
+      <div class="science-note">
+        <span>🔬</span>
+        Scientists are still investigating how one person can contain this much cuteness.
+      </div>
+
+      <div class="name-wave" aria-label="Yordanos">
+        <span style="--i:0;--c:#ff85a1">Y</span><span style="--i:1;--c:#ffb347">o</span><span style="--i:2;--c:#c9b8ff">r</span><span style="--i:3;--c:#9ef0d8">d</span><span style="--i:4;--c:#ff85a1">a</span><span style="--i:5;--c:#ffd166">n</span><span style="--i:6;--c:#a8d8ff">o</span><span style="--i:7;--c:#ff85a1">s</span>
+      </div>
+
+      <button class="cta-btn" id="surpriseBtn">
+        <span class="cta-icon">🎁</span>
+        <span class="cta-label">Reveal the Surprise</span>
+        <span class="cta-shine"></span>
+      </button>
+    </div>
+
+    <div id="balloons-layer"></div>
+    <div class="scroll-cue">✦ scroll ✦</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       §2  SURPRISE
+  ══════════════════════════════════════════ -->
+  <section id="surprise" class="site-section fade-in-section">
+    <div class="glass-panel surprise-panel">
+      <div class="panel-glow pink-glow"></div>
+      <div class="gift-burst">🎁 ✨ 💖</div>
+
+      <h2 class="surprise-h2">
+        Happy Birthday Cutie
+        <span class="heart-thump">❤️</span>
+      </h2>
+
+      <div class="poem">
+        <p style="--p:0">Aka the legendary <strong>Buchuchu</strong>.</p>
+        <p style="--p:1">Today the world celebrates the day</p>
+        <p style="--p:2">someone extremely special appeared</p>
+        <p style="--p:3">and started making life brighter</p>
+        <p style="--p:4" class="poem-climax">just by existing. ✨</p>
+      </div>
+
+      <div class="warning-block">
+        <div class="wb-header">⚠️ OFFICIAL WARNING ⚠️</div>
+        <p>Spending too much time near Buchuchu may cause uncontrollable smiling, random bursts of happiness, and a permanent inability to be grumpy. Side effects are irreversible. Authorities have been notified and have chosen to do nothing about it.</p>
+      </div>
+
+      <div class="fact-pills">
+        <div class="fact-pill">🐰 The word "Buchuchu" triggers +200% serotonin in 100% of people who know her.</div>
+        <div class="fact-pill">💖 Little bunnies globally have formally recognized Yordanos as one of their own.</div>
+        <div class="fact-pill">✨ Her existence has been classified as a natural wonder by the International Bureau of Adorableness.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       §3  CERTIFICATIONS (3-D Tilt Cards)
+  ══════════════════════════════════════════ -->
+  <section id="cards" class="site-section fade-in-section">
+    <div class="section-header">
+      <h2 class="s-title">Official Certifications</h2>
+      <p class="s-sub">Issued by the Bureau of Adorableness · Est. Yordanos's Birthday</p>
+    </div>
+
+    <div class="tilt-grid">
+      <div class="tcard" data-hue="340"><div class="tcard-glow"></div><div class="tcard-face"><div class="tc-em">🌟</div><div class="tc-name">Certified Cutie</div><div class="tc-detail">Since Birth · No Exceptions · Permanent</div><div class="tc-stamp">APPROVED ✓</div></div><div class="tcard-shine"></div></div>
+      <div class="tcard" data-hue="310"><div class="tcard-glow"></div><div class="tcard-face"><div class="tc-em">💘</div><div class="tc-name">Professional Heart Stealer</div><div class="tc-detail">License Unnecessary. Talent Immeasurable.</div><div class="tc-stamp">VERIFIED ✓</div></div><div class="tcard-shine"></div></div>
+      <div class="tcard" data-hue="270"><div class="tcard-glow"></div><div class="tcard-face"><div class="tc-em">👑</div><div class="tc-name">CEO of Being Adorable</div><div class="tc-detail">Leads the adorable sector with unmatched charisma.</div><div class="tc-stamp">CERTIFIED ✓</div></div><div class="tcard-shine"></div></div>
+      <div class="tcard" data-hue="0"><div class="tcard-glow"></div><div class="tcard-face"><div class="tc-em">🚨</div><div class="tc-name">Too Cute To Be Legal</div><div class="tc-detail">Case dismissed. Cuteness accepted as defense.</div><div class="tc-stamp">UNDER REVIEW</div></div><div class="tcard-shine"></div></div>
+      <div class="tcard" data-hue="200"><div class="tcard-glow"></div><div class="tcard-face"><div class="tc-em">🐰</div><div class="tc-name">Little Bunny of the Century</div><div class="tc-detail">Rare. Precious. Handle with love only.</div><div class="tc-stamp">ENDANGERED ♡</div></div><div class="tcard-shine"></div></div>
+      <div class="tcard" data-hue="45"><div class="tcard-glow"></div><div class="tcard-face"><div class="tc-em">☀️</div><div class="tc-name">Sunshine in Human Form</div><div class="tc-detail">The Buchuchu Effect™ is fully documented.</div><div class="tc-stamp">CONFIRMED ✓</div></div><div class="tcard-shine"></div></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       §4  PARTICLE TEXT
+  ══════════════════════════════════════════ -->
+  <section id="particle-sec" class="site-section fade-in-section">
+    <div class="pt-wrap">
+      <p class="pt-label">The name that started it all…</p>
+      <canvas id="name-canvas"></canvas>
+      <p class="pt-hint">Move your cursor through it 🖐️</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       §5  HAPPINESS GENERATOR
+  ══════════════════════════════════════════ -->
+  <section id="happiness" class="site-section fade-in-section">
+    <div class="glass-panel hg-panel">
+      <div class="panel-glow cyan-glow"></div>
+      <h2 class="hg-title">🐰 Buchuchu Happiness Generator 🐰</h2>
+
+      <div class="hg-counter">
+        <div class="hg-num" id="hgNum">0</div>
+        <div class="hg-unit">units of pure joy</div>
+      </div>
+
+      <div class="hg-ring-wrap">
+        <svg class="hg-ring-svg" viewBox="0 0 140 140">
+          <circle class="ring-track" cx="70" cy="70" r="58"/>
+          <circle class="ring-prog" id="ringProg" cx="70" cy="70" r="58"
+            stroke-dasharray="364.4" stroke-dashoffset="364.4"/>
+        </svg>
+        <div class="hg-ring-icon" id="ringIcon">💖</div>
+      </div>
+
+      <button class="hg-btn" id="hgBtn">
+        Generate Happiness ✨
+        <span class="hg-shine"></span>
+      </button>
+      <p class="hg-msg" id="hgMsg">Press the button. Trust the process. 🌸</p>
+      <div class="hg-hearts" id="hgHearts"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       §6  GRAND FINALE
+  ══════════════════════════════════════════ -->
+  <section id="finale" class="site-section finale-section">
+    <canvas id="nebula-canvas"></canvas>
+
+    <div class="finale-inner">
+      <div class="finale-candles">🕯️&nbsp;🎂&nbsp;🕯️</div>
+
+      <h2 class="finale-h2">
+        Happy Birthday<br>
+        <span class="finale-cutie">Cutie</span>
+      </h2>
+
+      <p class="finale-msg">
+        Stay amazing, stay adorable,<br>
+        and never stop being the legendary<br>
+        <span class="buchuchu-glow">Buchuchu</span> 🐰
+      </p>
+
+      <div class="finale-wishes">
+        <div class="fw-item" style="--fi:0">🌟 May this year be your most magical yet</div>
+        <div class="fw-item" style="--fi:1">💖 May you always know how deeply loved you are</div>
+        <div class="fw-item" style="--fi:2">✨ May every day feel like your birthday</div>
+        <div class="fw-item" style="--fi:3">🎉 May the legend of Buchuchu reign forever</div>
+      </div>
+
+      <div class="finale-btns">
+        <button class="fw-launch-btn" id="fwBtn">🎆 Launch Fireworks 🎆</button>
+        <button class="replay-btn" id="replayBtn">🎊 Celebrate Again 🎊</button>
+      </div>
+    </div>
+
+    <div id="finale-hearts"></div>
+    <footer class="site-footer">Made with ❤️ and a little bit of chaos &nbsp;·&nbsp; For Yordanos 🐰</footer>
+  </section>
+
+  <audio id="bgMusic" src="music.mp3" preload="auto" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
